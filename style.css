@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100%;
+  background: url('https://images.unsplash.com/photo-1591696205602-2b6a06b8376b?auto=compress&cs=tinysrgb&h=750&w=1260') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Cairo', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#loader {
+  color: #00ff00;
+  font-size: 30px;
+  font-weight: bold;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.login-container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.7);
+  width: 300px;
+  text-align: center;
+  animation: appear 1s ease forwards, glow 2s infinite alternate;
+}
+
+@keyframes appear {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 20px rgba(0, 255, 0, 0.5); }
+  100% { box-shadow: 0 0 40px rgba(0, 255, 0, 1); }
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+input, button {
+  width: 90%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 2px solid #00ff00;
+  background: transparent;
+  color: #00ff00;
+  font-size: 16px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+  background: #00ff00;
+  color: black;
+  box-shadow: 0 0 15px #00ff00;
+}
